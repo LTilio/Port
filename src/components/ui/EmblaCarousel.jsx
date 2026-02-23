@@ -1,5 +1,6 @@
 import useEmblaCarousel from "embla-carousel-react";
 import { useEffect, useState } from "react";
+import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
 import { CardProj } from "./CardProj";
 
 export function EmblaCarousel({ projects }) {
@@ -11,13 +12,19 @@ export function EmblaCarousel({ projects }) {
 
   const [selectedIndex, setSelectedIndex] = useState(1);
   const [showMask, setShowMask] = useState(false);
+  const [canScrollPrev, setCanScrollPrev] = useState(false);
+  const [canScrollNext, setCanScrollNext] = useState(false);
 
   useEffect(() => {
     if (!emblaApi) return;
 
     const onSelect = () => {
       setSelectedIndex(emblaApi.selectedScrollSnap());
-      setShowMask(emblaApi.canScrollPrev() && emblaApi.canScrollNext());
+      const prev = emblaApi.canScrollPrev();
+      const next = emblaApi.canScrollNext();
+      setCanScrollPrev(prev);
+      setCanScrollNext(next);
+      setShowMask(prev && next);
     };
 
     onSelect();
@@ -27,10 +34,10 @@ export function EmblaCarousel({ projects }) {
   }, [emblaApi]);
 
   return (
-    <div className="relative w-full h-full">
+    <div className="w-full h-full">
       <div
         ref={emblaRef}
-        className={`h-[500px]
+        className={`h-[500px] cursor-pointer
           ${
             showMask
               ? "md:mask-[linear-gradient(to_right,transparent,black_15%,black_85%,transparent)] transition-all duration-300"
@@ -58,6 +65,37 @@ export function EmblaCarousel({ projects }) {
             );
           })}
         </div>
+      </div>
+      <div className="-mt-10 flex items-center justify-between gap-3 relative z-10">
+        <button
+          type="button"
+          aria-label="Anterior"
+          onClick={() => emblaApi?.scrollPrev()}
+          disabled={!canScrollPrev}
+          className={`
+            grid place-items-center size-10 rounded-full
+            bg-black/40 text-white backdrop-blur
+            transition-opacity cursor-pointer
+            ${canScrollPrev ? "opacity-100 hover:bg-black/55" : "opacity-30 cursor-not-allowed"}
+          `}
+        >
+          <FiChevronLeft className="text-xl" />
+        </button>
+
+        <button
+          type="button"
+          aria-label="Próximo"
+          onClick={() => emblaApi?.scrollNext()}
+          disabled={!canScrollNext}
+          className={`
+            grid place-items-center size-10 rounded-full
+            bg-black/40 text-white backdrop-blur
+            transition-opacity cursor-pointer
+            ${canScrollNext ? "opacity-100 hover:bg-black/55" : "opacity-30 cursor-not-allowed"}
+          `}
+        >
+          <FiChevronRight className="text-xl" />
+        </button>
       </div>
     </div>
   );

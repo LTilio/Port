@@ -1,3 +1,4 @@
+import { FiArrowUpRight, FiCheck } from "react-icons/fi";
 import { EmblaCarousel } from "../components/ui/EmblaCarousel";
 
 export const Home = () => {
@@ -6,9 +7,86 @@ export const Home = () => {
       <div id="home" className="w-full">
         <div className="flex flex-col justify-end text-stone-700">
           <span className="font-bold text-3xl">Sou Leandro Tilio,</span>{" "}
-          <span className="text-lg font-medium mb-5">Desenvolvedor full-stack</span>
+          <span className="text-lg font-medium mb-5">Analista Desenvolvedor Jr.</span>
+          {/* <span className="text-lg font-medium mb-5">Desenvolvedor FullStack</span> */}
+          {/* <span className="text-lg font-medium mb-5"><small>Analista Desenvolvedor Jr.</small></span> */}
         </div>
       </div>
+      <section className="w-full pb-10">
+        <div className="relative overflow-hidden">
+          <div className="">
+            <h1 className="text-stone-800 py-5 md:pl-5 mx-auto font-bold text-4xl md:text-5xl tracking-tight">
+              Transformando ideias
+              <br /> <span className="md:pl-[350px] text-stone-700">em aplicações reais</span>
+            </h1>
+          </div>
+          <div className="relative grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+            <div className="text-stone-700">
+              <p className="mt-4 text-base md:text-lg leading-relaxed max-w-xl font-normal">
+                Da manutenção de sistemas legados <b>(PHP e Oracle)</b> ao desenvolvimento de novas aplicações com{" "}
+                <b>React, Next.js e NestJS</b>, atuando também com APIs, <b>PostgreSQL</b>, deploy e sustentação em
+                produção. Explorando <b>Svelte</b> para aplicar em projetos futuros.
+              </p>
+
+              <div className="mt-7 flex flex-wrap items-center gap-3">
+                <a
+                  href="#projects"
+                  className="inline-flex items-center justify-center gap-2 rounded-xl bg-stone-900 text-stone-50 px-5 py-2.5 text-sm font-medium hover:bg-stone-800 transition"
+                >
+                  Ver projetos <FiArrowUpRight />
+                </a>
+                <a
+                  href="https://www.linkedin.com/in/leandro-tilio/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center gap-2 rounded-xl border border-stone-400/70 bg-white/40 text-stone-900 px-5 py-2.5 text-sm font-medium hover:bg-white/70 transition"
+                >
+                  LinkedIn <FiArrowUpRight />
+                </a>
+                <a
+                  href="https://github.com/LTilio"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center gap-2 rounded-xl border border-stone-400/70 bg-white/40 text-stone-900 px-5 py-2.5 text-sm font-medium hover:bg-white/70 transition"
+                >
+                  GitHub <FiArrowUpRight />
+                </a>
+              </div>
+              {/* <div className="mt-6 flex flex-wrap gap-2 text-xs text-stone-700">
+              {["React", "Vite", "Tailwind", "Node", "NestJS", "PostgreSQL", "Docker"].map((t) => (
+                <span key={t} className="px-2.5 py-1 rounded-full bg-white/70 border border-stone-300/60">
+                  {t}
+                </span>
+              ))}
+            </div> */}
+            </div>
+
+            {/* <div className="absolute -bottom-4 -left-4 rounded-2xl bg-white/80 shadow-[0_12px_35px_-25px_rgba(0,0,0,0.45)] px-4 py-3 backdrop-blur">
+              <p className="text-xs font-medium text-stone-900">Foco atual</p>
+              <p className="text-sm text-stone-700">Full‑stack • APIs • Integrações</p>
+            </div>
+
+            <div className="absolute -top-4 -right-4 rounded-2xl bg-white/80 shadow-[0_12px_35px_-25px_rgba(0,0,0,0.45)] px-4 py-3 backdrop-blur">
+              <p className="text-xs font-medium text-stone-900">Stack</p>
+              <p className="text-sm text-stone-700">React • NestJS • PostgreSQL</p>
+            </div> */}
+            <ul className="mt-6 grid gap-3 text-sm md:text-base">
+              <li className="flex items-start gap-2">
+                <FiCheck className="mt-1 shrink-0 text-stone-900" />
+                <span>APIs REST e integrações com foco em clareza, segurança e manutenção</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <FiCheck className="mt-1 shrink-0 text-stone-900" />
+                <span>UI responsiva com boa hierarquia visual, performance e UX</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <FiCheck className="mt-1 shrink-0 text-stone-900" />
+                <span>PostgreSQL, Docker e noções de observabilidade no dia a dia</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
       <div id="projects" className="flex flex-col pt-5 justify-end text-stone-700">
         <span className="font-bold text-3xl">Projetos</span>{" "}
       </div>
@@ -63,29 +141,3 @@ export const Home = () => {
     </>
   );
 };
-
-// import blob from "../assets/img/blob.svg";
-// import trans from "../assets/img/TranshumansChilly.svg";
-
-// <div className="relative w-[50%]">
-//   {/* Blob – camada inferior */}
-//   <img
-//     src={blob}
-//     alt="blob bg"
-//     className="absolute bottom-0 left-0 w-full h-auto scale-x-[-1] opacity-90 drop-shadow-lg z-0"
-//   />
-
-//   {/* TC – camada superior */}
-//   <img src={trans} alt="tc" className="relative w-[90%] h-auto scale-x-[-1] drop-shadow-lg z-10" />
-// </div>;
-// <>
-//   <div className="md:w-full flex flex-col text-lg md:text-[1.2rem] text-balance">
-//     <p className="text-stone-700 leading-relaxed">
-//       Atualmente atuo como Analista Desenvolvedor Jr, desenvolvendo aplicações com <strong>React (Vite)</strong> e{" "}
-//       <strong>NestJS</strong>, focado em integrações e APIs REST. Também tenho contato com Java Spring Boot, além de
-//       experiência com <strong>PostgreSQL</strong>, <strong>Docker</strong> e práticas de{" "}
-//       <strong>observabilidade.</strong> Gosto de transformar ideias em sistemas eficientes, evoluir arquiteturas e
-//       entregar soluções escaláveis com qualidade e boas práticas.
-//     </p>
-//   </div>
-// </>
