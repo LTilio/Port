@@ -81,3 +81,14 @@ html {
 .hover-animate-whatsapp:hover {
   animation: whatsappPulse 1.8s ease-in-out infinite;
 }
+
+@layer utilities {
+  .title-stroke {
+    /* -webkit-text-stroke: 0.5px #f5f5f5; borda da letra */
+    /* text-stroke: 0.5px #f5f5f5; */
+  }
+
+  .title-shadow {
+    text-shadow: 2px 2px 0 rgba(0, 0, 0, 0.35); /* sombra deslocada */
+  }
+}

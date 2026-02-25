@@ -1,25 +1,47 @@
 import { FiArrowUpRight, FiCheck } from "react-icons/fi";
 import { EmblaCarousel } from "../components/ui/EmblaCarousel";
 
+import background from "../assets/img/blob.svg";
+
 export const Home = () => {
   return (
     <>
       <div id="home" className="w-full">
         <div className="flex flex-col justify-end text-stone-700">
           <span className="font-bold text-3xl">Sou Leandro Tilio,</span>{" "}
-          <span className="text-lg font-medium mb-5">Analista Desenvolvedor Jr.</span>
+          <span className="text-md font-medium mb-5">Analista Desenvolvedor Jr.</span>
           {/* <span className="text-lg font-medium mb-5">Desenvolvedor FullStack</span> */}
           {/* <span className="text-lg font-medium mb-5"><small>Analista Desenvolvedor Jr.</small></span> */}
         </div>
       </div>
-      <section className="w-full pb-10">
+      <section className="overflow-hidden w-full pb-10">
+        <img
+          src={background}
+          alt="background"
+          className="absolute flex justify-center items-center justify-self-end
+              w-[400px]
+              h-auto
+              top-50
+              blur-[110px]
+              pointer-events-none select-none animate-fadeIn"
+        />
         <div className="relative overflow-hidden">
-          <div className="">
-            <h1 className="text-stone-800 py-5 md:pl-5 mx-auto font-bold text-4xl md:text-5xl tracking-tight">
-              Transformando ideias
-              <br /> <span className="md:pl-[350px] text-stone-700">em aplicações reais</span>
-            </h1>
+          <div className="w-full py-3 md:px-25 animate-fadeIn">
+            <div className="min-w-full flex justify-start items-center">
+              <h1 className="text-stone-800 font-bold text-5xl md:text-7xl tracking-tight">Transformando ideias</h1>
+            </div>
+            <div className="min-w-full h-auto flex justify-end items-center mb-5 md:mb-15 text-right">
+              <div className="relative inline-block">
+                <h1 className="hidden md:block px-3 absolute left-[3px] top-[2px] text-stone-200 blur-[2px] font-bold text-4xl md:text-5xl tracking-tight whitespace-nowrap">
+                  em aplicações reais
+                </h1>
+                <h1 className="px-3 relative text-stone-700 title-stroke font-bold text-4xl md:text-5xl tracking-tight whitespace-nowrap">
+                  em aplicações reais
+                </h1>
+              </div>
+            </div>
           </div>
+
           <div className="relative grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
             <div className="text-stone-700">
               <p className="mt-4 text-base md:text-lg leading-relaxed max-w-xl font-normal">
