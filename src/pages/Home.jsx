@@ -26,13 +26,13 @@ export const Home = () => {
               pointer-events-none select-none animate-fadeIn"
         />
         <div className="relative overflow-hidden">
-          <div className="w-full py-3 md:px-25 animate-fadeIn">
+          <div className="w-full md:px-25 md:py-10 animate-fadeIn">
             <div className="min-w-full flex justify-start items-center">
               <h1 className="text-stone-800 font-bold text-5xl md:text-7xl tracking-tight">Transformando ideias</h1>
             </div>
             <div className="min-w-full h-auto flex justify-end items-center mb-5 md:mb-15 text-right">
               <div className="relative inline-block">
-                <h1 className="hidden md:block px-3 absolute left-[3px] top-[2px] text-stone-200 blur-[2px] font-bold text-4xl md:text-5xl tracking-tight whitespace-nowrap">
+                <h1 className="hidden md:block px-3 absolute left-[3px] top-[2px] text-stone-200 blur-[2px] font-bold text-4xl md:text-5xl tracking-tight md:whitespace-nowrap">
                   em aplicações reais
                 </h1>
                 <h1 className="px-3 relative text-stone-700 title-stroke font-bold text-4xl md:text-5xl tracking-tight whitespace-nowrap">
@@ -42,6 +42,23 @@ export const Home = () => {
             </div>
           </div>
 
+            <div className="mt-7 flex flex-wrap justify-end items-center gap-3 animate-fadeIn">
+              <a
+                href="#projects"
+                className="inline-flex items-center justify-center gap-2 rounded-xl bg-stone-900 text-stone-50 px-5 py-2.5 text-sm font-medium hover:bg-stone-800 transition"
+              >
+                Ver projetos <FiArrowUpRight />
+              </a>
+
+              <a
+                href="https://wa.me/5524992000808?text=Ol%C3%A1!%20Temos%20uma%20proposta%20pra%20voc%C3%AA.%20Podemos%20conversar%3F"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2 rounded-xl border border-stone-400/70 bg-white/40 text-stone-900 px-5 py-2.5 text-sm font-medium hover:bg-white/70 transition"
+              >
+                Contato <FiArrowUpRight />
+              </a>
+            </div>
           <div className="relative grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
             <div className="text-stone-700">
               <p className="mt-4 text-base md:text-lg leading-relaxed max-w-xl font-normal">
@@ -50,30 +67,6 @@ export const Home = () => {
                 produção. Explorando <b>Svelte</b> para aplicar em projetos futuros.
               </p>
 
-              <div className="mt-7 flex flex-wrap items-center gap-3">
-                <a
-                  href="#projects"
-                  className="inline-flex items-center justify-center gap-2 rounded-xl bg-stone-900 text-stone-50 px-5 py-2.5 text-sm font-medium hover:bg-stone-800 transition"
-                >
-                  Ver projetos <FiArrowUpRight />
-                </a>
-                <a
-                  href="https://www.linkedin.com/in/leandro-tilio/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 rounded-xl border border-stone-400/70 bg-white/40 text-stone-900 px-5 py-2.5 text-sm font-medium hover:bg-white/70 transition"
-                >
-                  LinkedIn <FiArrowUpRight />
-                </a>
-                <a
-                  href="https://github.com/LTilio"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 rounded-xl border border-stone-400/70 bg-white/40 text-stone-900 px-5 py-2.5 text-sm font-medium hover:bg-white/70 transition"
-                >
-                  GitHub <FiArrowUpRight />
-                </a>
-              </div>
               {/* <div className="mt-6 flex flex-wrap gap-2 text-xs text-stone-700">
               {["React", "Vite", "Tailwind", "Node", "NestJS", "PostgreSQL", "Docker"].map((t) => (
                 <span key={t} className="px-2.5 py-1 rounded-full bg-white/70 border border-stone-300/60">
@@ -92,20 +85,22 @@ export const Home = () => {
               <p className="text-xs font-medium text-stone-900">Stack</p>
               <p className="text-sm text-stone-700">React • NestJS • PostgreSQL</p>
             </div> */}
-            <ul className="mt-6 grid gap-3 text-sm md:text-base">
-              <li className="flex items-start gap-2">
-                <FiCheck className="mt-1 shrink-0 text-stone-900" />
-                <span>APIs REST e integrações com foco em clareza, segurança e manutenção</span>
-              </li>
-              <li className="flex items-start gap-2">
-                <FiCheck className="mt-1 shrink-0 text-stone-900" />
-                <span>UI responsiva com boa hierarquia visual, performance e UX</span>
-              </li>
-              <li className="flex items-start gap-2">
-                <FiCheck className="mt-1 shrink-0 text-stone-900" />
-                <span>PostgreSQL, Docker e noções de observabilidade no dia a dia</span>
-              </li>
-            </ul>
+            <div>
+              <ul className="mt-6 grid gap-3 text-sm md:text-base">
+                <li className="flex items-start gap-2">
+                  <FiCheck className="mt-1 shrink-0 text-stone-900" />
+                  <span>APIs REST e integrações com foco em clareza, segurança e manutenção</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <FiCheck className="mt-1 shrink-0 text-stone-900" />
+                  <span>UI responsiva com boa hierarquia visual, performance e UX</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <FiCheck className="mt-1 shrink-0 text-stone-900" />
+                  <span>PostgreSQL, Docker e noções de observabilidade no dia a dia</span>
+                </li>
+              </ul>
+            </div>
           </div>
         </div>
       </section>
