@@ -26,39 +26,39 @@ export const Home = () => {
               pointer-events-none select-none animate-fadeIn"
         />
         <div className="relative overflow-hidden">
-          <div className="w-full md:px-25 md:py-10 animate-fadeIn">
-            <div className="min-w-full flex justify-start items-center">
+          <div className="w-full md:px-10 py-5 animate-fadeIn">
+            <div className="min-w-full flex justify-center md:justify-start items-center text-center md:text-left">
               <h1 className="text-stone-800 font-bold text-5xl md:text-7xl tracking-tight">Transformando ideias</h1>
             </div>
-            <div className="min-w-full h-auto flex justify-end items-center mb-5 md:mb-15 text-right">
+            <div className="min-w-full h-auto flex justify-center md:justify-end items-center mb-5 md:mb-15 text-center md:text-right">
               <div className="relative inline-block">
-                <h1 className="hidden md:block px-3 absolute left-[3px] top-[2px] text-stone-200 blur-[2px] font-bold text-4xl md:text-5xl tracking-tight md:whitespace-nowrap">
+                <h1 className="hidden md:block absolute left-[3px] top-[2px] text-stone-200 blur-[2px] font-bold text-4xl md:text-5xl tracking-tight md:whitespace-nowrap">
                   em aplicações reais
                 </h1>
-                <h1 className="px-3 relative text-stone-700 title-stroke font-bold text-4xl md:text-5xl tracking-tight whitespace-nowrap">
+                <h1 className="relative text-stone-700 title-stroke font-bold text-4xl md:text-5xl tracking-tight whitespace-nowrap">
                   em aplicações reais
                 </h1>
               </div>
             </div>
           </div>
 
-            <div className="mt-7 flex flex-wrap justify-end items-center gap-3 animate-fadeIn">
-              <a
-                href="#projects"
-                className="inline-flex items-center justify-center gap-2 rounded-xl bg-stone-900 text-stone-50 px-5 py-2.5 text-sm font-medium hover:bg-stone-800 transition"
-              >
-                Ver projetos <FiArrowUpRight />
-              </a>
+          <div className="mb-5 md:mt-0 flex flex-col md:flex-row flex-wrap justify-center md:justify-end items-stretch md:items-center gap-3 animate-fadeIn">
+            <a
+              href="#projects"
+              className="inline-flex w-full md:w-auto items-center justify-center gap-2 rounded-xl bg-stone-900 text-stone-50 px-5 py-2.5 text-sm font-medium hover:bg-stone-800 transition"
+            >
+              Ver projetos <FiArrowUpRight />
+            </a>
 
-              <a
-                href="https://wa.me/5524992000808?text=Ol%C3%A1!%20Temos%20uma%20proposta%20pra%20voc%C3%AA.%20Podemos%20conversar%3F"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2 rounded-xl border border-stone-400/70 bg-white/40 text-stone-900 px-5 py-2.5 text-sm font-medium hover:bg-white/70 transition"
-              >
-                Contato <FiArrowUpRight />
-              </a>
-            </div>
+            <a
+              href="https://wa.me/5524992000808?text=Ol%C3%A1!%20Temos%20uma%20proposta%20pra%20voc%C3%AA.%20Podemos%20conversar%3F"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex w-full md:w-auto items-center justify-center gap-2 rounded-xl border border-stone-400/70 bg-white/40 text-stone-900 px-5 py-2.5 text-sm font-medium hover:bg-white/70 transition"
+            >
+              Contato <FiArrowUpRight />
+            </a>
+          </div>
           <div className="relative grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
             <div className="text-stone-700">
               <p className="mt-4 text-base md:text-lg leading-relaxed max-w-xl font-normal">
